@@ -1,0 +1,17 @@
+# ninja log v6
+37	458	7888315347497005	build.ninja	84d1c1429b9fa7b9
+27	300	7826073134107008	CMakeFiles/wikigraph.dir/src/graph_compression/graph_clustering/spectral_ordering/main.cpp.obj	24f20508429d36e5
+5	111	7888306733497733	src/lin_alg/CMakeFiles/lin_alg_lib.dir/rsvd.cpp.obj	ec6563d61a724844
+17	147	7888306733619734	src/CMakeFiles/wikigraph.dir/main.cpp.obj	a61bd285dac0f214
+10	113	7888306733558660	src/lin_alg/CMakeFiles/lin_alg_lib.dir/math_util.cpp.obj	778562f82b321761
+114	235	7888306734586653	src/lin_alg/liblin_alg_lib.a	560bcb3f28971138
+235	702	7888306735798232	src/wikigraph.exe	651db0da414e7f9a
+67	172	7889743649901115	src/math/CMakeFiles/math_lib.dir/rsvd.cpp.obj	254a96a05cbdc43e
+73	246	7889743649966522	src/math/CMakeFiles/math_lib.dir/math_util.cpp.obj	8ebaee586e2b5ac7
+246	383	7889743651689631	src/math/libmath_lib.a	b00354638c4b471d
+78	496	7889743650008721	src/CMakeFiles/wikigraph.dir/main.cpp.obj	7006f75a7af5c441
+496	806	7889743654200176	src/wikigraph.exe	f575f8f5d689f863
+25	347	7889744270328349	src/CMakeFiles/wikigraph.dir/main.cpp.obj	7006f75a7af5c441
+347	519	7889744273540815	src/wikigraph.exe	f575f8f5d689f863
+24	311	7889744436619848	src/CMakeFiles/wikigraph.dir/main.cpp.obj	7006f75a7af5c441
+312	416	7889744439504646	src/wikigraph.exe	f575f8f5d689f863

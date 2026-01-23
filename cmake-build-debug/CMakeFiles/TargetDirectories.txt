@@ -1,8 +1,8 @@
-C:/Users/0202n/Documents/wikigraph/cmake-build-debug/CMakeFiles/edit_cache.dir
-C:/Users/0202n/Documents/wikigraph/cmake-build-debug/CMakeFiles/rebuild_cache.dir
-C:/Users/0202n/Documents/wikigraph/cmake-build-debug/src/CMakeFiles/wikigraph.dir
-C:/Users/0202n/Documents/wikigraph/cmake-build-debug/src/CMakeFiles/edit_cache.dir
-C:/Users/0202n/Documents/wikigraph/cmake-build-debug/src/CMakeFiles/rebuild_cache.dir
-C:/Users/0202n/Documents/wikigraph/cmake-build-debug/src/math/CMakeFiles/math_lib.dir
-C:/Users/0202n/Documents/wikigraph/cmake-build-debug/src/math/CMakeFiles/edit_cache.dir
-C:/Users/0202n/Documents/wikigraph/cmake-build-debug/src/math/CMakeFiles/rebuild_cache.dir
+C:/Users/0202n/CLionProjects/wikigraph/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/0202n/CLionProjects/wikigraph/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/0202n/CLionProjects/wikigraph/cmake-build-debug/src/CMakeFiles/wikigraph.dir
+C:/Users/0202n/CLionProjects/wikigraph/cmake-build-debug/src/CMakeFiles/edit_cache.dir
+C:/Users/0202n/CLionProjects/wikigraph/cmake-build-debug/src/CMakeFiles/rebuild_cache.dir
+C:/Users/0202n/CLionProjects/wikigraph/cmake-build-debug/src/math/CMakeFiles/math_lib.dir
+C:/Users/0202n/CLionProjects/wikigraph/cmake-build-debug/src/math/CMakeFiles/edit_cache.dir
+C:/Users/0202n/CLionProjects/wikigraph/cmake-build-debug/src/math/CMakeFiles/rebuild_cache.dir

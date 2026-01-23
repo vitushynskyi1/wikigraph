@@ -1,0 +1,2 @@
+C:\PROGRA~1\JETBRA~1\CLION2~1.1\bin\mingw\bin\ar.exe qc libmath_lib.a CMakeFiles/math_lib.dir/rsvd.cpp.obj CMakeFiles/math_lib.dir/math_util.cpp.obj CMakeFiles/math_lib.dir/matrix_algebra.cpp.obj CMakeFiles/math_lib.dir/runtime_structures.cpp.obj CMakeFiles/math_lib.dir/numerical_lin_alg.cpp.obj
+C:\PROGRA~1\JETBRA~1\CLION2~1.1\bin\mingw\bin\ranlib.exe libmath_lib.a

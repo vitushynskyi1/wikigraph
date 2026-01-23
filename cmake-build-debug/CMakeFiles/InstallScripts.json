@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/0202n/CLionProjects/wikigraph/cmake-build-debug/cmake_install.cmake",
+		"C:/Users/0202n/CLionProjects/wikigraph/cmake-build-debug/src/cmake_install.cmake",
+		"C:/Users/0202n/CLionProjects/wikigraph/cmake-build-debug/src/math/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
